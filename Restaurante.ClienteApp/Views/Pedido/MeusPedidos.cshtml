@@ -1,0 +1,54 @@
+@model List<Restaurante.Shared.Models.Pedido>
+
+@{
+    ViewData["Title"] = "Meus Pedidos";
+}
+
+<h2>Meus Pedidos</h2>
+
+@if (!Model.Any())
+{
+    <p>Você ainda não fez nenhum pedido.</p>
+}
+else
+{
+    <div class="accordion" id="pedidosAccordion">
+        @for (int i = 0; i < Model.Count; i++)
+        {
+            var pedido = Model[i];
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="heading@i">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse@i" aria-expanded="false" aria-controls="collapse@i">
+                        Pedido @pedido.PedidoID - @pedido.DataPedido.ToString("dd/MM/yyyy HH:mm") - @pedido.Status
+                    </button>
+                </h2>
+                <div id="collapse@i" class="accordion-collapse collapse" aria-labelledby="heading@i" data-bs-parent="#pedidosAccordion">
+                    <div class="accordion-body">
+                        <table class="table table-bordered">
+                            <thead>
+                                <tr>
+                                    <th>Produto</th>
+                                    <th>Quantidade</th>
+                                    <th>Valor Unitário</th>
+                                    <th>Total</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in pedido.Itens)
+                                {
+                                    <tr>
+                                        <td>@item.Produto.Nome</td>
+                                        <td>@item.Quantidade</td>
+                                        <td>@item.ValorUnitario.ToString("C")</td>
+                                        <td>@(item.Quantidade * item.ValorUnitario).ToString("C")</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                        <p><strong>Total do Pedido: </strong>@pedido.Itens.Sum(i => i.Quantidade * i.ValorUnitario).ToString("C")</p>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}

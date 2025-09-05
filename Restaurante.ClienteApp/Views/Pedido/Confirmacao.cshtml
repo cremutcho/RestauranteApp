@@ -1,0 +1,21 @@
+<table class="table">
+    <thead>
+        <tr>
+            <th>Produto</th>
+            <th>Quantidade</th>
+            <th>Valor Unitário</th>
+            <th>Total</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var item in Model.Itens)
+        {
+            <tr>
+                <td>@item.Produto.Nome</td>
+                <td>@item.Quantidade</td>
+                <td>@(item.ValorUnitario.ToString("C"))</td>
+                <td>@((item.Quantidade * item.ValorUnitario).ToString("C"))</td>
+            </tr>
+        }
+    </tbody>
+</table>

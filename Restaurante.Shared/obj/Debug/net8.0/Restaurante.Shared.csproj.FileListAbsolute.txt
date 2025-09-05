@@ -1,0 +1,12 @@
+C:\Users\User\RestauranteSolution\Restaurante.Shared\bin\Debug\net8.0\Restaurante.Shared.deps.json
+C:\Users\User\RestauranteSolution\Restaurante.Shared\bin\Debug\net8.0\Restaurante.Shared.dll
+C:\Users\User\RestauranteSolution\Restaurante.Shared\bin\Debug\net8.0\Restaurante.Shared.pdb
+C:\Users\User\RestauranteSolution\Restaurante.Shared\obj\Debug\net8.0\Restaurante.Shared.csproj.AssemblyReference.cache
+C:\Users\User\RestauranteSolution\Restaurante.Shared\obj\Debug\net8.0\Restaurante.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\RestauranteSolution\Restaurante.Shared\obj\Debug\net8.0\Restaurante.Shared.AssemblyInfoInputs.cache
+C:\Users\User\RestauranteSolution\Restaurante.Shared\obj\Debug\net8.0\Restaurante.Shared.AssemblyInfo.cs
+C:\Users\User\RestauranteSolution\Restaurante.Shared\obj\Debug\net8.0\Restaurante.Shared.csproj.CoreCompileInputs.cache
+C:\Users\User\RestauranteSolution\Restaurante.Shared\obj\Debug\net8.0\Restaurante.Shared.dll
+C:\Users\User\RestauranteSolution\Restaurante.Shared\obj\Debug\net8.0\refint\Restaurante.Shared.dll
+C:\Users\User\RestauranteSolution\Restaurante.Shared\obj\Debug\net8.0\Restaurante.Shared.pdb
+C:\Users\User\RestauranteSolution\Restaurante.Shared\obj\Debug\net8.0\ref\Restaurante.Shared.dll

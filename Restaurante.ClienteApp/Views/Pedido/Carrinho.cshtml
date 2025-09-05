@@ -1,0 +1,39 @@
+@model List<Restaurante.ClienteApp.Models.CarrinhoViewModel>
+@{
+    ViewData["Title"] = "Carrinho";
+    int clienteId = ViewBag.ClienteId;
+}
+
+<h2>Carrinho</h2>
+
+<form asp-action="FinalizarPedido" method="post">
+    <input type="hidden" name="clienteId" value="@clienteId" />
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Produto</th>
+                <th>Preço Unitário</th>
+                <th>Quantidade</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            @for (int i = 0; i < Model.Count; i++)
+            {
+                <tr>
+                    <td>@Model[i].Nome</td>
+                    <td>@Model[i].Preco.ToString("C")</td>
+                    <td>
+                        <input type="number" name="itens[@i].Quantidade" value="@Model[i].Quantidade" min="0" class="form-control" />
+                        <input type="hidden" name="itens[@i].ProdutoID" value="@Model[i].ProdutoID" />
+                        <input type="hidden" name="itens[@i].Nome" value="@Model[i].Nome" />
+                        <input type="hidden" name="itens[@i].Preco" value="@Model[i].Preco" />
+                    </td>
+                    <td>@Model[i].Total.ToString("C")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <button type="submit" class="btn btn-primary">Finalizar Pedido</button>
+</form>
